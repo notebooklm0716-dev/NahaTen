@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-debug-30:/layout_activity_main.xml.flat",
+        "source": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-debug-30:/layout_item_weather.xml.flat",
+        "source": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-main-32:/layout/item_weather.xml"
+    },
+    {
+        "merged": "com.example.myapp-debug-30:/layout_activity_main.xml.flat",
+        "source": "com.example.myapp-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-debug-30:/layout_activity_main_x1.xml.flat",
+        "source": "/home/ash0kin2/.gradle/daemon/8.7/com.example.myapp-main-32:/layout/activity_main_x1.xml"
+    },
+    {
+        "merged": "com.example.myapp-debug-30:/layout_item_weather.xml.flat",
+        "source": "com.example.myapp-main-32:/layout/item_weather.xml"
+    }
+]

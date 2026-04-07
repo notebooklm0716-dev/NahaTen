@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+id cardRoot
+id dateText
+id descriptionCard
+id descriptionText
+id maxTempText
+id minTempText
+id publicTimeText
+id settingsButton
+id telopText
+id titleText
+id weatherIcon
+id weatherRecyclerView
+layout activity_main
+layout activity_main_x1
+layout item_weather
